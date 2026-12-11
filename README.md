@@ -45,29 +45,7 @@ An end-to-end music intelligence and 4-lane rhythm game where uploaded audio is 
 
 ---
 
-### 2. Sound Reactor v2 — 3D Audio-Reactive Starfighter & Gesture Controller
-
-<p align="center">
-  <img src="assets/card-sound-reactor.png" alt="Sound Reactor v2" width="100%" />
-</p>
-
-**Status:** Completed locally (`v2.0.0`, `8` backend `pytest` checks + Vite build verified — preparing repository publish)
-
-A 3D cyber-tunnel starfighter experience where offline Librosa frequency analysis and live Web Audio FFT work together to choreograph obstacles, shaders, and per-song leaderboards in real time.
-
-- **Pre-Computed Multi-Band Timeline:** Extracts smoothed, 98th-percentile-normalized Bass (`20–250 Hz`), Midrange (`250–2000 Hz`), Treble (`2–10.5 kHz`), RMS, onset strength, spectral centroid, and a 24-band log spectrum, cached atomically on disk under content-addressed `.npz` keys with single-flight `Future` deduplication.
-- **Custom Three.js & GLSL Pipeline:** Implements a half-resolution HDR `FastBloomPass` fused directly into an ACES Filmic / sRGB tone-mapping output pass, procedural starfighter hull geometry with a Fresnel bass shield shader, and adaptive quality scaling (`High / Medium / Low`).
-- **Browser Hand-Gesture Control:** Integrates `@mediapipe/tasks-vision` (local WASM runtime) for optional webcam palm steering, closed-fist pause, and open-palm resume without streaming video off-device.
-
-| Track Select & 24-Band Sonic Profile | 3D Cyber-Tunnel Flight & Live Spectrum HUD |
-|---|---|
-| ![Sound Reactor Track Select](assets/previews/reactor_menu.png) | ![Sound Reactor 3D Gameplay HUD](assets/previews/reactor_gameplay.png) |
-
-**Stack:** `Python` &bull; `FastAPI` &bull; `Uvicorn` &bull; `Librosa` &bull; `NumPy` &bull; `SciPy` &bull; `SoundFile` &bull; `Pydantic` &bull; `Three.js` &bull; `GLSL` &bull; `Vite` &bull; `Web Audio API` &bull; `MediaPipe Hands`
-
----
-
-### 3. Unidirectional Threat Detection — Inbound-Only Brute Force & Spray Classifier
+### 2. Unidirectional Threat Detection — Inbound-Only Brute Force & Spray Classifier
 
 <p align="center">
   <a href="https://github.com/Sujal-Sharma-Codes/unidirectional-threat-detection">
@@ -100,8 +78,8 @@ Every technology below is actively used inside repositories in this portfolio:
 | **Programming Languages** | `Python`, `TypeScript`, `JavaScript`, `SQL`, `HTML5 / CSS3`, `GLSL` |
 | **Data Science, ML & DSP** | `Librosa`, `NumPy`, `pandas`, `scikit-learn`, `SciPy`, `Numba`, `PyTorch`, `Hugging Face transformers / diffusers`, `Joblib` |
 | **Backend & Real-Time** | `FastAPI`, `Uvicorn`, `Flask` (`Server-Sent Events`), `Socket.IO` (`python-socketio`), `Pydantic` |
-| **Frontend & 3D Interaction** | `React 18`, `Three.js`, `Vite`, `Web Audio API`, `HTML5 Canvas`, `MediaPipe Tasks Vision` |
-| **Databases & Persistence** | `SQLite` (`sqlite3`), Atomic JSON state stores |
+| **Frontend & 3D Interaction** | `React 18`, `Three.js`, `Vite`, `Web Audio API`, `HTML5 Canvas` |
+| **Databases & Persistence** | `SQLite` (`sqlite3`) |
 | **Security & Networking Utilities** | `Scapy`, `pynput`, Socket-based traffic simulation |
 | **Tooling & Testing** | `Git & GitHub`, `GitHub Actions CI`, `pytest`, `Electron`, `Jupyter Notebook / Google Colab` |
 
