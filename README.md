@@ -45,7 +45,31 @@ An end-to-end music intelligence and 4-lane rhythm game where uploaded audio is 
 
 ---
 
-### 2. Unidirectional Threat Detection — Inbound-Only Brute Force & Spray Classifier
+### 2. Sound Reactor v2 — 3D Audio-Reactive Starfighter, Campaign & Boss Combat
+
+<p align="center">
+  <a href="https://github.com/Sujal-Sharma-Codes/sound-reactor">
+    <img src="assets/card-sound-reactor.png" alt="Sound Reactor v2" width="100%" />
+  </a>
+</p>
+
+**Repository:** [`Sujal-Sharma-Codes/sound-reactor`](https://github.com/Sujal-Sharma-Codes/sound-reactor) &nbsp;&bull;&nbsp; **License:** MIT &nbsp;&bull;&nbsp; **Status:** Active (`v2.0.0`, `8` backend `pytest` checks + Vite build verified)
+
+A 3D cyber-tunnel starfighter experience where offline Librosa frequency analysis and live Web Audio FFT choreograph acoustic sections (`intro`, `cruise`, `build`, `drop`, `climax`), Story Campaign sectors, and rhythm-synced Boss encounters.
+
+- **Pre-Computed Multi-Band Timeline & Acoustic Phasing:** Extracts Bass (`20–250 Hz`), Midrange (`250–2000 Hz`), Treble (`2–10.5 kHz`), RMS, onset strength, spectral centroid, and a 24-band log spectrum, cached atomically under content-addressed `.npz` keys with single-flight `Future` deduplication.
+- **Story Campaign, Bosses & Active Flight Mechanics:** Includes 4 built-in tracks (`Cosmic Drift`, `Neon Overdrive`, `Hypercore Pulse`, `Phase Collapse` `152 BPM`), 4 distinct procedural 3D Bosses (`SUB-WARDEN`, `PRISM-LATTICE`, `HYPERCORE OVERLORD`, `ENTROPY ARCHITECT`), adaptive `SHADOW CORE` bosses on custom uploads, `SHIFT` Phase Dash, `8×` Resonance Overdrive, Web Audio synth SFX, and beat-synced `SPACE` Harmonic Rail Beams.
+- **Custom Three.js Bloom & MediaPipe Hands:** Implements half-resolution HDR `FastBloomPass` fused into ACES Filmic tone-mapping alongside optional local WASM webcam hand-gesture steering (`@mediapipe/tasks-vision`).
+
+| Story Campaign Select & Sonic Profile | 3D Boss Combat (`SUB-WARDEN` & Rail Beam) |
+|---|---|
+| ![Sound Reactor Story Campaign](assets/previews/reactor_menu.png) | ![Sound Reactor 3D Boss Battle](assets/previews/reactor_gameplay.png) |
+
+**Stack:** `Python` &bull; `FastAPI` &bull; `Uvicorn` &bull; `Librosa` &bull; `NumPy` &bull; `SciPy` &bull; `SoundFile` &bull; `Pydantic` &bull; `Three.js` &bull; `GLSL` &bull; `Vite` &bull; `Web Audio API` &bull; `MediaPipe Hands`
+
+---
+
+### 3. Unidirectional Threat Detection — Inbound-Only Brute Force & Spray Classifier
 
 <p align="center">
   <a href="https://github.com/Sujal-Sharma-Codes/unidirectional-threat-detection">
@@ -78,8 +102,8 @@ Every technology below is actively used inside repositories in this portfolio:
 | **Programming Languages** | `Python`, `TypeScript`, `JavaScript`, `SQL`, `HTML5 / CSS3`, `GLSL` |
 | **Data Science, ML & DSP** | `Librosa`, `NumPy`, `pandas`, `scikit-learn`, `SciPy`, `Numba`, `PyTorch`, `Hugging Face transformers / diffusers`, `Joblib` |
 | **Backend & Real-Time** | `FastAPI`, `Uvicorn`, `Flask` (`Server-Sent Events`), `Socket.IO` (`python-socketio`), `Pydantic` |
-| **Frontend & 3D Interaction** | `React 18`, `Three.js`, `Vite`, `Web Audio API`, `HTML5 Canvas` |
-| **Databases & Persistence** | `SQLite` (`sqlite3`) |
+| **Frontend & 3D Interaction** | `React 18`, `Three.js`, `Vite`, `Web Audio API`, `HTML5 Canvas`, `MediaPipe Tasks Vision` |
+| **Databases & Persistence** | `SQLite` (`sqlite3`), Atomic JSON state stores |
 | **Security & Networking Utilities** | `Scapy`, `pynput`, Socket-based traffic simulation |
 | **Tooling & Testing** | `Git & GitHub`, `GitHub Actions CI`, `pytest`, `Electron`, `Jupyter Notebook / Google Colab` |
 
